@@ -212,10 +212,10 @@ class _ConsumptionScreenState extends State<ConsumptionScreen> {
                 ),
                 child: Row(
                   children: [
-                    _buildFilterItem('Jour', Icons.water_drop, _selectedFilter == 'Jour'),
-                    _buildFilterItem('Semaine', Icons.calendar_view_week, _selectedFilter == 'Semaine'),
-                    _buildFilterItem('Mois', Icons.calendar_month, _selectedFilter == 'Mois'),
-                    _buildFilterItem('Année', Icons.bar_chart, _selectedFilter == 'Année'),
+                    _buildFilterItem('Jour', Icons.calendar_today_outlined, _selectedFilter == 'Jour'),
+                    _buildFilterItem('Semaine', Icons.date_range_outlined, _selectedFilter == 'Semaine'),
+                    _buildFilterItem('Mois', Icons.calendar_month_outlined, _selectedFilter == 'Mois'),
+                    _buildFilterItem('Année', Icons.bar_chart_outlined, _selectedFilter == 'Année'),
                   ],
                 ),
               ),
